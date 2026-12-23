@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+
+# Client build output
+blog/client/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# package-lock.json
+
+/package-lock.json
